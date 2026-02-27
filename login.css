@@ -1,0 +1,89 @@
+body {
+  font-family: "Rubik", sans-serif;
+  margin: 0;
+  padding: 0;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./img/shop-banner2.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* پنل سفید وسط صفحه */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* پنل ورود */
+.login-panel {
+  background: rgba(255, 255, 255, 0.95); /* کمی شفافیت برای دیدن پس‌زمینه */
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-panel h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* فرم */
+.login-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-panel label {
+  text-align: right;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-panel input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-panel button {
+  padding: 12px;
+  font-size: 16px;
+  background: #e6123d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-panel button:hover {
+  background: #c50f32;
+}
+
+/* لینک ثبت نام */
+.login-panel p {
+  font-size: 13px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.login-panel p a {
+  color: #e6123d;
+  text-decoration: none;
+}
+
+.login-panel p a:hover {
+  text-decoration: underline;
+}
+
+.back-home-btn {
+  text-decoration: none;
+}

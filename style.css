@@ -1,0 +1,377 @@
+body {
+  margin: 0;
+  font-family: "Rubik", sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+
+header {
+  background: #e6123d;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header input {
+  width: 40%;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+  margin: 0 10px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* BANNER */
+
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: #ff4757;
+  color: white;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.menu-item img {
+  width: 22px;
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.welcome {
+  margin-right: auto; /* میره سمت چپ */
+  font-size: 20px;
+}
+
+/* PRODUCTS */
+
+.products {
+  padding: 30px;
+}
+
+.product-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+}
+
+.card button {
+  background: #e6123d;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #c50f32;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* STORY SECTION */
+
+.story-section {
+  background: #f2f2f2;
+  padding: 25px 0;
+}
+
+.story-container {
+  display: flex;
+  gap: 20px; /* فاصله بین استوری‌ها */
+  justify-content: center; /* وسط‌چین کردن همه استوری‌ها */
+  padding: 10px 20px; /* padding کمتر برای بهتر شدن چینش */
+  overflow-x: auto;
+  scrollbar-width: none; /* فایرفاکس */
+}
+
+.story-container::-webkit-scrollbar {
+  display: none; /* کروم */
+}
+
+.story {
+  text-align: center;
+  flex: 0 0 auto; /* مهم: اجازه نده استوری کش بیاد */
+  cursor: pointer;
+}
+
+.story-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(45deg, #d63384, #ff6a00);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-img img {
+  width: 72px; /* کمی کوچکتر برای فضای padding */
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+}
+
+.story p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.promo-banner {
+  width: 100%;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-banner img {
+  width: 100%; /* اندازه دلخواه */
+  /* max-width: 1200px; */
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.product-categories {
+  background: #fff;
+  padding: 40px 20px;
+}
+
+.product-categories h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+}
+
+.categories-container {
+  display: flex;
+  flex-wrap: wrap; /* برای دو ردیف */
+  justify-content: center; /* وسط‌چین کردن هر ردیف */
+  gap: 30px 25px; /* فاصله افقی و عمودی */
+}
+
+.products h2 {
+  color: #fff;
+}
+
+/* کارت دسته‌بندی */
+.category-card {
+  width: 250px; /* کارت بزرگتر */
+  background: #e6123d;
+  padding: 13px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-card img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 12px;
+}
+
+.category-card p {
+  font-size: 28px; /* متن بزرگتر */
+  font-weight: 500;
+  color: #fff;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+}
+
+/* محصول کانتینر */
+.product-container {
+  display: flex;
+  flex-wrap: wrap; /* برای دو ردیف */
+  justify-content: center; /* وسط چین کردن ردیف‌ها */
+  gap: 25px 30px; /* فاصله افقی و عمودی */
+  padding: 20px 0;
+}
+
+/* کارت محصولات */
+.card {
+  background: white;
+  width: 200px; /* عرض ثابت برای همه کارت‌ها */
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px; /* ارتفاع ثابت برای همه تصاویر */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.card p {
+  color: #d70018;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card button {
+  background: #e6123d;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #c50f32;
+}
+
+.about-us {
+  background: #f8f8f8;
+  padding: 40px 20px;
+  font-family: "Rubik", sans-serif;
+}
+
+.about-us h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #333;
+}
+
+.support-info {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.links-group h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.links-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links-group ul li {
+  margin-bottom: 8px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.links-group ul li:hover {
+  color: #e6123d;
+}
+
+.newsletter {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.newsletter h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter input[type="email"] {
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  min-width: 220px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  font-size: 14px;
+  background: #e6123d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newsletter button:hover {
+  background: #c50f32;
+}
